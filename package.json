@@ -1,0 +1,12 @@
+{
+  "name": "payel-ai",
+  "version": "8.0.0",
+  "private": true,
+  "description": "Payel AI v8 - voice AI companion",
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor-community/speech-recognition": "^7.0.0"
+  }
+}
